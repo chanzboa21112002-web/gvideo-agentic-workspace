@@ -25,6 +25,9 @@ Luật quản lý dự án (`inputs/` · `outputs/`) ở `AGENTS.md` của works
 | "Lúc nào thì…", tìm một cảnh, một câu nói | `tim` | **có** |
 | "Có bao nhiêu lần…" | `dem` | **có** |
 | Câu hỏi khác về nội dung | `hoi` | **có** |
+| QA bắt lỗi video thành phẩm 2ch / Sukatto (bố cục, lip-sync, tiêu đề 27%, nhịp) | `soi-2ch` | không |
+| Mổ xẻ video đối thủ 2ch / Sukatto JP (hook 00:00, nhịp cảnh, 3 hồi, hiệu ứng) | `mo-xe-doi-thu` | không |
+| Quét danh sách nhân vật đối thủ phục vụ `kho_vai` (tag giới/tuổi/dấu nhận diện, gợi ý đổi >=3 yếu tố A9) | `quet-vai` | không |
 
 Không rõ người dùng muốn gì thì hỏi lại một câu, đừng chạy bừa: mỗi lần chạy là tốn token thật.
 
