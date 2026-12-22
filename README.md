@@ -46,7 +46,7 @@ outputs/20261005_143000_yt-7Z5Vy9JBANs/
 - Hỏi lại về video cũ: truyền `inputs/<dự án>` thay cho link.
 - Xem danh sách: `uv run --script .agents/skills/phan-tich-video/scripts/phan_tich.py --ds`
 
-## Sáu chế độ
+## Chín chế độ (6 gốc + 3 chuyên cho dây chuyền 2ch / Sukatto)
 
 | Chế độ | Làm gì |
 |---|---|
@@ -56,6 +56,9 @@ outputs/20261005_143000_yt-7Z5Vy9JBANs/
 | `tim` | Tìm mọi lần một thứ xuất hiện |
 | `dem` | Đếm vật hoặc hành động, kèm từng mốc |
 | `hoi` | Câu hỏi tự do, mỗi ý kèm mốc làm bằng chứng |
+| `soi-2ch` | QA bắt lỗi video thành phẩm 9:16 của `nha-may-2ch` theo từng giây `MM:SS` (tiêu đề 27%, đè nhân vật, lip-sync, âm thanh) |
+| `mo-xe-doi-thu` | Mổ xẻ video đối thủ 2ch/Sukatto JP (hook `00:00`, cấu trúc 3 hồi, nhịp cắt cảnh, VFX, điểm đáng học) |
+| `quet-vai` | Quét nhân vật từ video đối thủ phục vụ `kho_vai` (giới/tuổi/dấu nhận diện, mốc rõ mặt, gợi ý đổi >=3 yếu tố chuẩn A9) |
 
 Thêm chế độ: thêm một mục vào `.agents/skills/phan-tich-video/references/che-do.md`, không phải sửa script.
 
